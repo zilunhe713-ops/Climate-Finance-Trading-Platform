@@ -295,3 +295,20 @@ reproducibility and conflict with the constitution's validation requirements.
 This decision changes repository packaging only. It does not change model
 formulas, data, results, permitted use, or the existing research-only / Iterate
 model-promotion decision.
+
+## Increment 15 decision
+
+**Engineering Accepted for current-tree open-source handoff; model status
+unchanged.**
+
+The repository now has a neutral runtime identity, portable configuration,
+current-tree privacy/secret controls, MIT licensing, setup/data/AI disclosures,
+rebranding guidance, regression coverage, and browser evidence. Supported
+calculations and numerical inputs/outputs are unchanged. The two metadata-only
+lineage redactions reconcile to updated manifest hashes.
+
+Git history was not rewritten. It contains legacy contributor identity strings
+but no detected high-risk credentials. Removing those historical strings would
+require a separately authorized force rewrite and coordination with every
+clone. Engineering acceptance does not promote the climate model: it remains a
+research prototype and is not approved for investment use.

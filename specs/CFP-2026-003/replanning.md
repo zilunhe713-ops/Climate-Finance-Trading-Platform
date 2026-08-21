@@ -533,3 +533,19 @@ records, and automated tests. Exact binary duplicates, superseded methodology
 artifacts, and chart-folder notes that are not required to run or validate the
 model will be removed. Active tests will not be deleted: they are durable
 validation evidence required by the constitution and are not client tools.
+
+## Increment 15 replanning decision — open-source handoff readiness
+
+The capstone handoff requires a neutral, portable repository that does not
+embed client branding, contributor-specific machine paths, personal contact
+details, or credentials. The application and supported documentation will use
+a generic project identity. VS Code settings and governed metadata will use
+workspace-relative or repository-relative paths. Obsolete branded repair-review
+exports will be removed because they are neither runtime dependencies nor the
+current supported client references.
+
+The handoff will add an MIT license, concise setup/data-source/AI-assistance
+disclosures, and optional rebranding guidance. AI assistance is a development
+disclosure only: the application has no LLM runtime dependency and no LLM API
+key is required. Model formulas, scenario inputs, issuer results, permitted use,
+and research-only model-promotion status remain unchanged.

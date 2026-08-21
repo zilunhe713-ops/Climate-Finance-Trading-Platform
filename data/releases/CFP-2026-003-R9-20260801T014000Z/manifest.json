@@ -20,7 +20,7 @@
       "data/releases/CFP-2026-003-R9-20260801T014000Z/processed/duk_carbon_price_sensitivity.csv": "50ba2a8071fad820ccfc86b24b2c3e57c6d8f39ee797a3111c3aaa93a2e80993",
       "data/releases/CFP-2026-003-R9-20260801T014000Z/processed/duk_epa_facility_emissions_2023.csv": "ac0195cce5c472920f7198410b5416eebf1521571d7ad4126ffb0cede234e3f0",
       "data/releases/CFP-2026-003-R9-20260801T014000Z/processed/duk_facility_fema_context_2025.csv": "b3591b5c9b6136a210a0324dc3eae7fd99bfd0e247a40f4e1591d411d0640020",
-      "data/releases/CFP-2026-003-R9-20260801T014000Z/processed/duk_sec_fcff_bridge_2025.csv": "d9d55d3376925382c9dcaa3631f2296365de92ca9e134a9e78735454f8e7e2b5",
+      "data/releases/CFP-2026-003-R9-20260801T014000Z/processed/duk_sec_fcff_bridge_2025.csv": "4727b1581902c3492236d3a72e20c093e75a9305c7e84971776cbd2837848cfc",
       "data/releases/CFP-2026-003-R9-20260801T014000Z/processed/pilot_candidate_screen.csv": "ce5aae9040e46c61e505d40c321e8fb2700b2aaac9131195230140701d0fc635"
     },
     "sec_source_release_id": "CFP-2026-003-R8-20260801T005207Z",
@@ -28,6 +28,11 @@
     "valuation_status": "not calculable"
   },
   "feature_id": "CFP-2026-003",
+  "handoff_redaction": {
+    "applied_at": "2026-08-21",
+    "field": "source_release_path",
+    "reason": "Replaced contributor-specific absolute path with the equivalent repository-relative lineage path; numerical values are unchanged."
+  },
   "release_id": "CFP-2026-003-R9-20260801T014000Z",
   "source_entries": [
     {

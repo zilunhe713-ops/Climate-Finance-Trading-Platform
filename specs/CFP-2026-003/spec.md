@@ -417,3 +417,25 @@ fill a missing company result with a manual coefficient.
    MUST NOT be deleted merely to make the repository appear simpler.
 5. Application code, governed releases, calculations, and model-promotion
    status MUST remain unchanged.
+
+## Increment 15 — open-source handoff requirements
+
+1. Client names, logos, trademarks, and client-specific titles MUST NOT appear
+   in the application UI, runtime metadata, supported handoff documentation, or
+   code comments.
+2. Tracked runtime/configuration files MUST NOT contain personal absolute file
+   paths, personal email addresses, passwords, private keys, or API tokens.
+3. VS Code launch and interpreter settings MUST resolve from
+   `${workspaceFolder}` rather than a contributor's computer.
+4. The repository MUST include the standard MIT license and a README with a
+   minimal run guide, public-data credits, limitations, AI-assistance
+   disclosure, and a statement that no LLM service is required at runtime.
+5. Optional rebranding guidance MUST identify a single application-name setting
+   and prohibit implying endorsement by any client or data provider.
+6. Obsolete branded repair-review exports MAY be removed; supported calculation
+   PDFs and reproducibility tests MUST remain.
+7. Validation MUST include the full automated suite, Python compilation,
+   tracked-text branding/path/secret scans, manifest reconciliation for any
+   sanitized release metadata, and local browser review.
+8. Climate-risk calculations, governed numerical inputs, outputs, and model
+   promotion MUST remain unchanged.

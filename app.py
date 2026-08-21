@@ -1,8 +1,8 @@
 # -*- coding: utf-8 -*-
 """
-Jennison Climate-Risk Research Platform
+Climate Scenario Valuation Research Platform
 
-Local client-facing prototype inspired by the existing China A-share dashboard.
+Local research prototype for transparent climate-scenario valuation.
 Run:
     python app.py
 Open:
@@ -45,6 +45,7 @@ PROJECT_DIR = Path(__file__).parent
 DATA_DIR = PROJECT_DIR / "data"
 DATA_DIR.mkdir(exist_ok=True)
 ISSUER_SECTOR_MASTER_PATH = DATA_DIR / "issuer_sector_master.csv"
+PLATFORM_NAME = "Climate Scenario Valuation Research Platform"
 
 PORT = 8865
 DEFAULT_PORTFOLIO_VALUE = 50_000_000
@@ -66,7 +67,7 @@ NCEI_BILLION_EVENTS_JSON_URL = "https://www.ncei.noaa.gov/monitoring-content/bil
 CLIMATE_DATA_CACHE = DATA_DIR / "official_climate_data_cache.json"
 NWS_ACTIVE_ALERTS_URL = "https://api.weather.gov/alerts/active?status=actual&message_type=alert"
 DAILY_CLIMATE_CACHE = DATA_DIR / "daily_climate_alerts_cache.json"
-NWS_USER_AGENT = "JennisonClimateFinancePrototype/1.0 (local research)"
+NWS_USER_AGENT = "ClimateScenarioValuationPrototype/1.0 (public research)"
 FEMA_NRI_URL = "https://www.fema.gov/flood-maps/products-tools/national-risk-index"
 FEMA_NRI_DATA_URL = "https://www.fema.gov/about/openfema/data-sets/national-risk-index-data"
 NASA_FIRMS_URL = "https://firms.modaps.eosdis.nasa.gov/"
@@ -6457,7 +6458,7 @@ def build_payload():
     latest_regime = regime_for_year(latest_year, climate_rows)
     return {
         "generated_at": datetime.now().strftime("%Y-%m-%d %H:%M:%S"),
-        "platform": "Jennison Climate-Risk Research Platform",
+        "platform": PLATFORM_NAME,
         "climate_source": "NWS + NASA/NOAA/NCEI official inputs, with FEMA/EPA/EIA/NGFS/SEC source-ready risk mapping",
         "market_source": market_source,
         "methodology": "Target-reference climate scenario repricing plus a separate NWS event-nowcast overlay",
@@ -6493,7 +6494,7 @@ HTML = r"""<!doctype html>
 <head>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>Jennison Climate-Risk Research Platform</title>
+  <title>__PLATFORM_NAME__</title>
   <style>
     :root {
       --bg:#f5f7fb; --panel:#ffffff; --panel2:#f9fbff; --line:#dbe3ef; --text:#172033;
@@ -6896,7 +6897,7 @@ HTML = r"""<!doctype html>
 <body>
 <header>
   <div class="light-mark" aria-hidden="true"><span></span><span></span><span></span></div>
-  <h1>Jennison Climate-Risk Research Platform</h1>
+  <h1>__PLATFORM_NAME__</h1>
   <span class="header-context">Long-term scenario valuation prototype</span>
   <span class="badge" id="regimeBadge">Loading regime...</span>
   <span class="badge" id="sourceBadge">Sources loading</span>
@@ -8785,6 +8786,8 @@ setInterval(()=>{ loadDashboard(); }, 900000);
 </html>
 """
 
+HTML = HTML.replace("__PLATFORM_NAME__", PLATFORM_NAME)
+
 
 class Handler(BaseHTTPRequestHandler):
     def _send_json(self, data, status=200):
@@ -8865,7 +8868,7 @@ class Handler(BaseHTTPRequestHandler):
 def main():
     server = ThreadingHTTPServer(("127.0.0.1", PORT), Handler)
     url = f"http://127.0.0.1:{PORT}"
-    print(f"Jennison Climate-Risk Research Platform started: {url}")
+    print(f"{PLATFORM_NAME} started: {url}")
     if "--no-browser" not in sys.argv:
         threading.Timer(0.8, lambda: webbrowser.open(url)).start()
     try:

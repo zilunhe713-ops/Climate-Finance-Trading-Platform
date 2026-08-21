@@ -153,3 +153,18 @@
    unambiguous.
 5. Re-run tests, Python compilation, and Git whitespace checks; record the
    exact retained and deleted artifacts.
+
+## Increment 15 implementation plan
+
+1. Inventory client branding, personal paths/contact details, credential-like
+   strings, runtime titles, generated review artifacts, and setup gaps.
+2. Centralize a neutral application name; update runtime metadata, HTML title,
+   heading, user agents, README, and portable VS Code configuration.
+3. Replace contributor-specific release paths with repository-relative lineage
+   and reconcile the affected manifest hashes without changing model values.
+4. Remove obsolete branded repair-review exports; add MIT licensing, AI
+   assistance disclosure, public-source credits, and rebranding guidance.
+5. Add narrow handoff-readiness regression coverage and run full tests,
+   compilation, scans, PDF text inspection, manifest checks, and browser QA.
+6. Record validation, engineering decision, unchanged model-promotion status,
+   roadmap state, and publish through a feature branch for review.

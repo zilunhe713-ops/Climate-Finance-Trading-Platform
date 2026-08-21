@@ -20,3 +20,13 @@ CFP-2026-003 Increment 14 removes duplicate and superseded client documents,
 retains one calculation guide and one current eight-issuer methodology, and
 labels scripts/tests/governance as maintainer-only. Model code, governed data,
 calculations, and research-only promotion status are unchanged.
+
+## Open-source handoff readiness — 2026-08-21
+
+CFP-2026-003 Increment 15 is engineering-accepted for current-tree handoff. The
+application is brand-neutral, configuration and lineage paths are portable,
+obsolete branded review exports are removed, and MIT/setup/data/AI/rebranding
+materials plus regression evidence are included. Climate calculations and the
+research-only model-promotion decision are unchanged. Historical contributor
+identity strings remain in prior commits pending separate authorization for any
+force rewrite.
