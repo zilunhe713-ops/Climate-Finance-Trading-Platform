@@ -110,10 +110,12 @@ def main():
     release_dir = DATA_DIR / "issuer_sector" / release_id
     release_dir.mkdir(parents=True, exist_ok=False)
 
-    sec_user_agent = os.environ.get(
-        "SEC_USER_AGENT",
-        "ClimateFinanceResearch/1.0 github.com/zilunhe713-ops/Climate-Finance-Trading-Platform",
-    )
+    sec_user_agent = os.environ.get("SEC_USER_AGENT", "").strip()
+    if not sec_user_agent:
+        raise RuntimeError(
+            "Set SEC_USER_AGENT to an identifiable application and durable "
+            "team contact before downloading SEC data."
+        )
     sec_headers = {
         "User-Agent": sec_user_agent,
         "Accept": "application/json",

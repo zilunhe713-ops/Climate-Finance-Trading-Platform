@@ -5,9 +5,8 @@
       "name": "Run Climate Finance Dashboard",
       "type": "python",
       "request": "launch",
-      "program": "/Users/zilunhe/Desktop/Climate-Finance-Trading-Platform/app.py",
-      "cwd": "/Users/zilunhe/Desktop/Climate-Finance-Trading-Platform",
-      "python": "/Users/zilunhe/Desktop/Climate-Finance-Trading-Platform/.venv/bin/python",
+      "program": "${workspaceFolder}/app.py",
+      "cwd": "${workspaceFolder}",
       "console": "integratedTerminal",
       "justMyCode": true
     }

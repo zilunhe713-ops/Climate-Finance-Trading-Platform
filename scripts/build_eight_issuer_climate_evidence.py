@@ -12,6 +12,7 @@ import argparse
 import csv
 import hashlib
 import json
+import os
 import shutil
 import urllib.parse
 import urllib.request
@@ -22,7 +23,10 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 RELEASES = ROOT / "data" / "releases"
 TICKERS = ("AAPL", "CAT", "CVX", "DE", "DUK", "MSFT", "NEE", "XOM")
-USER_AGENT = "Climate-Finance-Trading-Platform/1.0 zilunhe713@gmail.com"
+USER_AGENT = os.environ.get(
+    "CLIMATE_DATA_USER_AGENT",
+    "ClimateScenarioValuationPrototype/1.0 (public research)",
+).strip()
 FEMA_LAYER = "https://services.arcgis.com/XG15cJAlne2vxtgt/arcgis/rest/services/National_Risk_Index_Counties/FeatureServer/0"
 CIE_API = "https://cie-api-v2.climateanalytics.org/api/timeseries/"
 RETRIEVED_AT = datetime.now(timezone.utc).replace(microsecond=0).isoformat()

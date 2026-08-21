@@ -765,3 +765,58 @@ git diff --check
 
 Compilation and whitespace checks passed. Application code, governed releases,
 calculation outputs, and model-promotion status were unchanged.
+
+## Increment 15 validation — open-source handoff readiness
+
+The supported application and handoff documentation now use the neutral
+`Climate Scenario Valuation Research Platform` identity. Client branding was
+removed from runtime code, HTML title/heading, API metadata, startup output,
+README, supported PDFs/workbooks, user-agent strings, and tracked filenames.
+The obsolete branded `outputs/repair_review/` workbook, inspection dump, and 12
+rendered review images were removed; they were not runtime dependencies or
+supported handoff references.
+
+Contributor-specific VS Code paths were replaced with `${workspaceFolder}` and
+interpreter auto-selection. Two governed DUK bridge rows now use the equivalent
+repository-relative R8 lineage path. Their R9/R10 processed hashes were
+recalculated and the manifests record the handoff redaction; numerical fields
+were unchanged. Personal contact details were removed from default user agents,
+while SEC rebuild documentation continues to require a locally supplied,
+identifiable `SEC_USER_AGENT`.
+
+Delivered handoff controls:
+
+- standard MIT `LICENSE`;
+- minimal local run instructions and neutral supported-document entry point;
+- public-source credits and third-party data-license boundary;
+- OpenAI Codex development-assistance disclosure and explicit statement that
+  no LLM or LLM API key is required at runtime;
+- optional non-endorsement rebranding guidance;
+- six automated handoff-readiness regression tests.
+
+Validation evidence on 2026-08-21:
+
+```text
+.venv/bin/python -m unittest discover -v
+Ran 102 tests in 91.148s — OK
+
+.venv/bin/python -m py_compile \
+  app.py scripts/build_eight_issuer_climate_evidence.py \
+  scripts/build_issuer_sector_master.py \
+  scripts/ingest_authoritative_data.py test_handoff_readiness.py
+git diff --check
+```
+
+Tracked current-tree scans returned zero supported-runtime branding hits, zero
+personal absolute paths/contact hits, zero branded PDF/workbook hits, and zero
+high-risk GitHub/OpenAI/AWS/private-key indicators. A full Git-history scan also
+found zero high-risk credential indicators. Historical commits retain legacy
+contributor email and absolute-path strings; they are not credentials and were
+not force-rewritten because history rewriting is destructive and was not
+authorized.
+
+Local browser verification at `http://127.0.0.1:8870/` confirmed the neutral
+browser title and H1, neutral `/api/dashboard` platform metadata, a successful
+AAPL model run through valuation/FCFF/value sections, no client-brand string,
+and no console errors. The only test warning was the pre-existing local
+urllib3/LibreSSL compatibility warning.

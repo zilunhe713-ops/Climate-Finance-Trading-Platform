@@ -1,13 +1,13 @@
-# Jennison Climate-Risk Research Platform
+# Climate Scenario Valuation Research Platform
 
 This repository is a research prototype for transparent climate scenario analysis. It separates physical risk, macro and supply-chain transmission, and direct transition channels so an analyst can see what drives a result.
 
 The model is **not promoted for portfolio construction, security recommendations, tactical trading, audited valuation, or regulatory Climate VaR**. Engineering acceptance is separate from model and investment approval.
 
-## Client demo entry point
+## Supported demo entry point
 
-Jennison users should use only the running application and the two retained
-client references:
+External reviewers should use only the running application and the two retained
+methodology references:
 
 - `output/pdf/climate_model_calculation_workflow.pdf` for the calculation flow;
 - `output/pdf/eight_issuer_climate_scenario_valuation_methodology.pdf` for the
@@ -15,7 +15,7 @@ client references:
 
 The `scripts/`, `test_*.py`, `.specify/`, and `specs/` paths are maintainer
 assets. They are retained for reproducibility and model governance, not as
-client workflows or supported Jennison tools.
+supported end-user workflows.
 
 ## Current governed scope
 
@@ -130,12 +130,44 @@ The active overhaul is `CFP-2026-003`. Its documents are under `specs/CFP-2026-0
 ## Run locally
 
 ```bash
+git clone https://github.com/zilunhe713-ops/Climate-Finance-Trading-Platform.git
+cd Climate-Finance-Trading-Platform
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt
 .venv/bin/python app.py
 ```
 
 Open `http://127.0.0.1:8865`.
+
+No LLM account, LLM API key, or hosted AI service is required to run the
+application. Optional public-data rebuilds may require provider-specific
+environment variables described in [docs/api-access.md](docs/api-access.md).
+
+## Public-data credits
+
+The prototype uses or preserves governed inputs from the SEC, U.S. Treasury,
+EPA, FEMA, NGFS Scenario Explorer, Climate Impact Explorer, NOAA/NWS, NASA,
+EIA, BEA, and issuer public disclosures. Source URLs, retrieval times, release
+IDs, transformations, allowed uses, limitations, and hashes are recorded under
+`data/releases/` where available. Provider publication does not imply provider
+or client endorsement of this prototype.
+
+## AI assistance disclosure
+
+OpenAI Codex was used as a coding and documentation assistant during
+development. Human contributors remained responsible for requirements,
+source selection, model assumptions, review, and acceptance. The runtime is a
+local Python application and does not call an LLM. The development account or
+billing tier is not embedded in the code and is not required by recipients.
+
+## License and rebranding
+
+The code is provided under the [MIT License](LICENSE). See
+[docs/rebranding.md](docs/rebranding.md) for the optional neutral rebranding
+process. Do not use a client or data-provider name or logo without permission,
+and do not imply endorsement. The MIT License applies to the project code and
+documentation; third-party datasets and issuer materials retain their original
+licenses and terms.
 
 ## Maintainer-only data and validation assets
 

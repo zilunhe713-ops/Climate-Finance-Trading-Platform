@@ -25,10 +25,7 @@ from urllib.request import Request, urlopen
 
 PROJECT_ROOT = Path(__file__).resolve().parents[1]
 RELEASES_ROOT = PROJECT_ROOT / "data" / "releases"
-DEFAULT_USER_AGENT = (
-    "Climate-Finance-Trading-Platform/1.0 "
-    "https://github.com/zilunhe713-ops/Climate-Finance-Trading-Platform"
-)
+DEFAULT_USER_AGENT = "ClimateScenarioValuationPrototype/1.0 (public research)"
 NWS_ACTIVE_ALERTS_URL = "https://api.weather.gov/alerts/active"
 NOAA_STORM_INDEX_URL = "https://www.ncei.noaa.gov/pub/data/swdi/stormevents/csvfiles/"
 TREASURY_YIELD_CURVE_URL = (
